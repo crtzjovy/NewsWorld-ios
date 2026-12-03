@@ -1,0 +1,31 @@
+name: NewsWorld
+options:
+  bundleIdPrefix: com.newsworld
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  NewsWorld:
+    type: application
+    platform: iOS
+    sources:
+      - NewsWorld
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.newsworld.app
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: "NO"
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: NewsWorld
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
